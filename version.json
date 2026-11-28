@@ -2,7 +2,7 @@
   "version": "1.0.6",
   "windows": {
     "url": "https://github.com/AnwerAbdelkadir/Ambero-Downloads/releases/download/v1.0.6/Ambero-1.0.6-Setup.exe",
-    "sha256": "a68e5afeed4fc93bbc793015f6f63d7e2f63b7a7789a8f44b1599f3749733823",
-    "notes": "Fixed the Windows update check."
+    "sha256": "f8dee50b7503d5a4b6ac76946d1404d1183fd053fbbbbcd76273dd59a1c80de2",
+    "notes": "Fixed the Windows update check; new desktop download card."
   }
 }
