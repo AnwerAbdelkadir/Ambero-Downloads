@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "windows": {
-    "url": "https://github.com/AnwerAbdelkadir/Ambero-Downloads/releases/download/v1.0.5/Ambero-1.0.5-Setup.exe",
-    "sha256": "e1cc28072f740361d2872b92b9b03b625734aaac15242d5c015fd538bf41acf5",
-    "notes": "New TV keyboard, remote-friendly forms and a clearer light theme."
+    "url": "https://github.com/AnwerAbdelkadir/Ambero-Downloads/releases/download/v1.0.6/Ambero-1.0.6-Setup.exe",
+    "sha256": "a68e5afeed4fc93bbc793015f6f63d7e2f63b7a7789a8f44b1599f3749733823",
+    "notes": "Fixed the Windows update check."
   }
 }
