@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "windows": {
-    "url": "https://github.com/AnwerAbdelkadir/Ambero-Downloads/releases/download/v1.0.7/Ambero-1.0.7-Setup.exe",
-    "sha256": "f1600a18187df19b9f5b133e4e04b17a59b3497d7d7285eae5508804c5dc7494",
-    "notes": "New splash experience with light and dark theme support, refined animation, and general fixes."
-  }
+    "version":  "1.0.8",
+    "windows":  {
+                    "url":  "https://github.com/AnwerAbdelkadir/Ambero-Downloads/releases/download/v1.0.8/Ambero-1.0.8-Setup.exe",
+                    "sha256":  "ccc5a4ee07fc041e66ebc577828fca2d1bf3083d3ed86a6461d74f8e2b8b0eac",
+                    "notes":  "Cast to TV (Google Cast + DLNA), automatic HTTPS upgrade, desktop shortcuts and promo cards."
+                }
 }
